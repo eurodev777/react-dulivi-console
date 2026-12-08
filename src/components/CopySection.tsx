@@ -11,8 +11,8 @@ const TITLES = [
   "Tenha seu Sistema Web",
 ];
 
-const DESCRIPTION = `WhatsApp: (13) 92009-5181
-E-mail: joaojpmoreira25@gmail.com`;
+const DESCRIPTION = `Contato: (13) 92009-5181
+Website: https://dexterlabr.vercel.app/`;
 
 export default function CopySection({ onShowToast }: CopySectionProps) {
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
