@@ -6,12 +6,12 @@ interface CopySectionProps {
 }
 
 const TITLES = [
-  "Desenvolvimento de sistemas",
-  "Tenha seu aplicativo",
-  "Tenha seu app",
+  "Tenha seu Software",
+  "Tenha sua Aplicativo Web",
+  "Tenha seu Sistema Web",
 ];
 
-const DESCRIPTION = `WhatsApp: (13) 99102-7026
+const DESCRIPTION = `WhatsApp: (13) 92009-5181
 E-mail: joaojpmoreira25@gmail.com`;
 
 export default function CopySection({ onShowToast }: CopySectionProps) {

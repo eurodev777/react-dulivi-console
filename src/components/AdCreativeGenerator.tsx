@@ -6,8 +6,8 @@ interface AdCreativeGeneratorProps {
 }
 
 const SIZE = 1080;
-const PRICE = "R$ 499,00";
-const PRODUCT_LINES = ["SISTEMA WEB", "APP MOBILE", "SOFTWARE", "OU APLICATIVO"];
+const PRICE = "R$ 399,90";
+const PRODUCT_LINES = ["Software", "Sistema Web", "API e Integrações", "ou Aplicativo Web (PWA)"];
 
 const BACKGROUND_IMAGE = "/criativos/software-bg.png";
 
@@ -457,7 +457,7 @@ export default function AdCreativeGenerator({
               </p>
 
               <p className="text-sm text-slate-700">
-                A partir de <strong>R$ 499,00</strong> —
+                A partir de <strong>R$ 399,00</strong> —
                 pagamento único
               </p>
 
