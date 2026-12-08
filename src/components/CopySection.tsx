@@ -6,8 +6,8 @@ interface CopySectionProps {
 }
 
 const TITLES = [
-  "Tenha seu Software",
-  "Tenha seu Aplicativo Web",
+  "Tenha seu próprio Software",
+  "Tenha sua própria plataforma",
   "Tenha seu Sistema Web",
 ];
 
