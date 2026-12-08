@@ -12,7 +12,7 @@ const TITLES = [
 ];
 
 const DESCRIPTION = `Contato: (13) 92009-5181
-Website: https://dexterlabr.vercel.app/`;
+Website: https://dexterlabr.vercel.app`;
 
 export default function CopySection({ onShowToast }: CopySectionProps) {
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
